@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "fantasy_tavern:block/astrolabe",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "fantasy_tavern:block/astrolabe"
+    },
+    "facing=south": {
+      "model": "fantasy_tavern:block/astrolabe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "fantasy_tavern:block/astrolabe",
+      "y": 270
+    }
+  }
+}

@@ -18,14 +18,8 @@ public class Coreblocks {
     public static final DeferredRegister<Block> BLOCKS =
             DeferredRegister.create(ForgeRegistries.BLOCKS, FANTASY_TAVERN.MOD_ID);
 
-    public static final RegistryObject<Block> SARA_EDEN_FUMO =
-            registerBlocks("sara_eden_fumo",()-> new FumoBlock(BlockBehaviour.Properties.of().strength(3.0F, 2.0F).noOcclusion()));
-
     public static final RegistryObject<Block> LEX_EDEN_FUMO =
             registerBlocks("lex_eden_fumo",()-> new FumoBlock(BlockBehaviour.Properties.of().strength(3.0F, 2.0F).noOcclusion()));
-
-    public static final RegistryObject<Block> TIREZ_EDEN_FUMO =
-            registerBlocks("tirez_eden_fumo",()-> new FumoBlock(BlockBehaviour.Properties.of().strength(3.0F, 2.0F).noOcclusion()));
 
     public static final RegistryObject<Block> HYSLER_FUMO =
             registerBlocks("hysler_fumo",()-> new FumoBlock(BlockBehaviour.Properties.of().strength(3.0F, 2.0F).noOcclusion()));

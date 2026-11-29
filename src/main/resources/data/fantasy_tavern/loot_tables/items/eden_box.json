@@ -8,7 +8,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:sweet_berries",
-          "weight": 38,
+          "weight": 41,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -27,51 +27,61 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 16,
-                "max": 16
+                "min": 16.0,
+                "max": 16.0
               }
             }
           ]
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:illusionary_night",
-          "weight": 5
+          "name": "fantasy_tavern:dolls_in_pseudo_paradise",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:dream_of_huaxu",
-          "weight": 5
+          "name": "fantasy_tavern:ghostly_field_club",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:the_purest_sky_and_sea",
-          "weight": 5
+          "name": "fantasy_tavern:changeability_of_strange_dream",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:celestial_wizardr",
-          "weight": 5
+          "name": "fantasy_tavern:retrospective_53_minutes",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:bell_of_avici",
-          "weight": 5
+          "name": "fantasy_tavern:magical_astronomy",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:emotional_skyscraper",
-          "weight": 5
+          "name": "fantasy_tavern:unknown_flower_mesmerizing_journey",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:wind_of_agartha",
-          "weight": 5
+          "name": "fantasy_tavern:rainbow_colored_big_dipper",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:the_sea_that_reflects_one_s_home_planet",
-          "weight": 5
+          "name": "fantasy_tavern:trojan_green_asteroid",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fantasy_tavern:neo_traditionalism_of_japan",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fantasy_tavern:dr_latencys_freak_report",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
@@ -80,18 +90,18 @@
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:illusionary_white_traveler",
-          "weight": 5
+          "name": "fantasy_tavern:dateless_bar_old_adam",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:mugen_noh",
-          "weight": 5
+          "name": "fantasy_tavern:taboo_japan_disentanglement",
+          "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "fantasy_tavern:entrust_the_world_to_idols",
-          "weight": 5
+          "name": "fantasy_tavern:artificial_utopia_in_ruins",
+          "weight": 4
         }
       ,
         {

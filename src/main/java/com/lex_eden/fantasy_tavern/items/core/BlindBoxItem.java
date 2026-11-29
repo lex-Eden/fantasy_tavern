@@ -42,6 +42,5 @@ public class BlindBoxItem extends Item {
                     }
                 }
             return InteractionResultHolder.sidedSuccess(itemstack, level.isClientSide());
-
+        }
     }
-}

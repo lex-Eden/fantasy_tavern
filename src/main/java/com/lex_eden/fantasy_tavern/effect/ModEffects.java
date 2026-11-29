@@ -26,6 +26,9 @@ public class ModEffects {
     public static final RegistryObject<MobEffect> SCARLETT=
             MOB_EFFECTS.register("scarlett",()->new Scarlett(MobEffectCategory.BENEFICIAL,0xFCA8B8));
 
+    public static final RegistryObject<MobEffect> PENG_LAI=
+            MOB_EFFECTS.register("peng_lai",()->new Scarlett(MobEffectCategory.BENEFICIAL,0xFCA8B8));
+
 
 
     public static void register(IEventBus eventBus) {

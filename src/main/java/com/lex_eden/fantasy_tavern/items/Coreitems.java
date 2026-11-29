@@ -31,7 +31,7 @@ public class Coreitems {
     public static final RegistryObject<Item> YEAST =
             ITEMS.register("yeast",()-> new Item((new Item.Properties())));
     public static final RegistryObject<Item> WINE_GLASS=
-            ITEMS.register("wine_glass",()-> new Item((new Item.Properties())));
+            ITEMS.register("wine_glass",()-> new Item(new Item.Properties()));
     public static final RegistryObject<Item> EDEN_BOX=
             ITEMS.register("eden_box",()-> new BlindBoxItem((new Item.Properties())));
     // 物品注册-浆果
@@ -57,16 +57,6 @@ public class Coreitems {
             ITEMS.register("brandy",()-> new DrinkablePotionItem(
                     (new Item.Properties()).stacksTo(1),
                     List.of(), 3, 1.2f));
-    // 饮品-鸡尾酒特调
-    // 效果应该遵循以下物品给予
-    // 发光浆果：夜视
-    // 浆果：生命恢复，幸运
-    // 附魔浆果：生命恢复，幸运，生命提升，伤害吸收
-    // 现实饮品
-    // 普通的饱食度 5 6.0F
-    // 少见的饱食度 5 7.2F
-    // 稀有的饱食度 6 9.6F
-    // 史诗的饱食度 可自定义
     // 玛格丽特
     public static final RegistryObject<Item> MARGARET =
             ITEMS.register("margaret",()-> new DrinkablePotionItem(
@@ -77,11 +67,6 @@ public class Coreitems {
             ITEMS.register("manhattan",()-> new DrinkablePotionItem(
                     (new Item.Properties()).stacksTo(1).rarity(Rarity.UNCOMMON),
                     List.of(), 5, 7.2f));
-    // 鸡尾酒
-
-    //附魔浆果汁
-
-    // 其他饮品
 
     //古明地恋
     public static final RegistryObject<Item> KOMEIJI_KOISHI =
@@ -98,6 +83,9 @@ public class Coreitems {
     //蕾米莉亚
     public static final RegistryObject<Item> REMILIA =
             ITEMS.register("remilia",()-> new CocktailBlockItem(DrinkItemblocks.REMILIA.get()));
+    //亡失感情
+    public static final RegistryObject<Item> THE_LOST_EMOTION =
+            ITEMS.register("the_lost_emotion",()-> new CocktailBlockItem(DrinkItemblocks.THE_LOST_EMOTION.get()));
 
     //十四夜
     public static final RegistryObject<Item> FOURTEENTH_NIGHT =
@@ -108,45 +96,46 @@ public class Coreitems {
     //竹林月光
     public static final RegistryObject<Item> KAGUYA =
             ITEMS.register("kaguya",()-> new DrinkBlockItem(DrinkItemblocks.KAGUYA.get()));
-    //虚幻之樱
 
-
-    //幻视之夜
-    public static final RegistryObject<Item> ILLUSIONARY_NIGHT =
-            ITEMS.register("illusionary_night",()-> new CocktailBlockItem(DrinkItemblocks.ILLUSIONARY_NIGHT.get()));
-    //上海红茶
-    public static final RegistryObject<Item> DREAM_OF_HUAXU =
-            ITEMS.register("dream_of_huaxu",()-> new CocktailBlockItem(DrinkItemblocks.DREAM_OF_HUAXU.get()));
-    //最澄澈的空与海
-    public static final RegistryObject<Item> THE_PUREST_SKY_AND_SEA =
-            ITEMS.register("the_purest_sky_and_sea",()-> new CocktailBlockItem(DrinkItemblocks.THE_PUREST_SKY_AND_SEA.get()));
-    //太空魔术
-    public static final RegistryObject<Item> CELESTIAL_WIZARDR =
-            ITEMS.register("celestial_wizardr",()-> new CocktailBlockItem(DrinkItemblocks.CELESTIAL_WIZARDR.get()));
-    //无间之钟
-    public static final RegistryObject<Item> BELL_OF_AVICI =
-            ITEMS.register("bell_of_avici",()-> new CocktailBlockItem(DrinkItemblocks.BELL_OF_AVICI.get()));
-    //感情的摩天轮
-    public static final RegistryObject<Item> EMOTIONAL_SKYSCRAPER =
-            ITEMS.register("emotional_skyscraper",()-> new CocktailBlockItem(DrinkItemblocks.EMOTIONAL_SKYSCRAPER.get()));
-    //阿加尔塔之风
-    public static final RegistryObject<Item> WIND_OF_AGARTHA =
-            ITEMS.register("wind_of_agartha",()-> new CocktailBlockItem(DrinkItemblocks.WIND_OF_AGARTHA.get()));
-    //故乡之星倒映之海
-    public static final RegistryObject<Item> THE_SEA_THAT_REFLECTS_ONE_S_HOME_PLANET =
-            ITEMS.register("the_sea_that_reflects_one_s_home_planet",()-> new CocktailBlockItem(DrinkItemblocks.THE_SEA_THAT_REFLECTS_ONE_S_HOME_PLANET.get()));
-    //亡失感情
-    public static final RegistryObject<Item> THE_LOST_EMOTION =
-            ITEMS.register("the_lost_emotion",()-> new CocktailBlockItem(DrinkItemblocks.THE_LOST_EMOTION.get()));
-    //幻想的白色旅人
-    public static final RegistryObject<Item> ILLUSIONARY_WHITE_TRAVELER =
-            ITEMS.register("illusionary_white_traveler",()-> new CocktailBlockItem(DrinkItemblocks.ILLUSIONARY_WHITE_TRAVELER.get()));
-    //梦幻能
-    public static final RegistryObject<Item> MUGEN_NOH =
-            ITEMS.register("mugen_noh",()-> new CocktailBlockItem(DrinkItemblocks.MUGEN_NOH.get()));
-    //寄世界于偶像
-    public static final RegistryObject<Item> ENTRUST_THE_WORLD_TO_IDOLS =
-            ITEMS.register("entrust_the_world_to_idols",()-> new CocktailBlockItem(DrinkItemblocks.ENTRUST_THE_WORLD_TO_IDOLS.get()));
+    //蓬莱人形
+    public static final RegistryObject<Item> DOLLS_IN_PSEUDO_PARADISE =
+            ITEMS.register("dolls_in_pseudo_paradise",()-> new CocktailBlockItem(DrinkItemblocks.DOLLS_IN_PSEUDO_PARADISE.get()));
+    //莲台野夜行
+    public static final RegistryObject<Item> GHOSTLY_FIELD_CLUB =
+            ITEMS.register("ghostly_field_club",()-> new CocktailBlockItem(DrinkItemblocks.GHOSTLY_FIELD_CLUB.get()));
+    //梦违科学世纪
+    public static final RegistryObject<Item> CHANGEABILITY_OF_STRANGE_DREAM =
+            ITEMS.register("changeability_of_strange_dream",()-> new CocktailBlockItem(DrinkItemblocks.CHANGEABILITY_OF_STRANGE_DREAM.get()));
+    //卯酉东海道
+    public static final RegistryObject<Item> RETROSPECTIVE_53_MINUTES =
+            ITEMS.register("retrospective_53_minutes",()-> new CocktailBlockItem(DrinkItemblocks.RETROSPECTIVE_53_MINUTES.get()));
+    //大空魔术
+    public static final RegistryObject<Item> MAGICAL_ASTRONOMY =
+            ITEMS.register("magical_astronomy",()-> new CocktailBlockItem(DrinkItemblocks.MAGICAL_ASTRONOMY.get()));
+    //未知之花 魅知之旅
+    public static final RegistryObject<Item> UNKNOWN_FLOWER_MESMERIZING_JOURNEY =
+            ITEMS.register("unknown_flower_mesmerizing_journey",()-> new CocktailBlockItem(DrinkItemblocks.UNKNOWN_FLOWER_MESMERIZING_JOURNEY.get()));
+    //鸟船遗迹
+    public static final RegistryObject<Item> TROJAN_GREEN_ASTEROID =
+            ITEMS.register("trojan_green_asteroid",()-> new CocktailBlockItem(DrinkItemblocks.TROJAN_GREEN_ASTEROID.get()));
+    //伊奘诺物质
+    public static final RegistryObject<Item> NEO_TRADITIONALISM_OF_JAPAN =
+            ITEMS.register("neo_traditionalism_of_japan",()-> new CocktailBlockItem(DrinkItemblocks.NEO_TRADITIONALISM_OF_JAPAN.get()));
+    //燕石博物志
+    public static final RegistryObject<Item> DR_LATENCYS_FREAK_REPORT =
+            ITEMS.register("dr_latencys_freak_report",()-> new CocktailBlockItem(DrinkItemblocks.DR_LATENCYS_FREAK_REPORT.get()));
+    //旧约酒馆
+    public static final RegistryObject<Item> DATELESS_BAR_OLD_ADAM =
+            ITEMS.register("dateless_bar_old_adam",()-> new CocktailBlockItem(DrinkItemblocks.DATELESS_BAR_OLD_ADAM.get()));
+    //虹色的北斗七星
+    public static final RegistryObject<Item> RAINBOW_COLORED_BIG_DIPPER =
+            ITEMS.register("rainbow_colored_big_dipper",()-> new CocktailBlockItem(DrinkItemblocks.RAINBOW_COLORED_BIG_DIPPER.get()));
+    //七夕坂梦幻能
+    public static final RegistryObject<Item> TABOO_JAPAN_DISENTANGLEMENT =
+            ITEMS.register("taboo_japan_disentanglement",()-> new CocktailBlockItem(DrinkItemblocks.TABOO_JAPAN_DISENTANGLEMENT.get()));
+    //灵长新益菓
+    public static final RegistryObject<Item> ARTIFICIAL_UTOPIA_IN_RUINS =
+            ITEMS.register("artificial_utopia_in_ruins",()-> new CocktailBlockItem(DrinkItemblocks.ARTIFICIAL_UTOPIA_IN_RUINS.get()));
 
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus);

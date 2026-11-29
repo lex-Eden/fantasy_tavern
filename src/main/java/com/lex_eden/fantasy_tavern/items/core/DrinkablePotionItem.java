@@ -37,7 +37,7 @@ public class DrinkablePotionItem extends PotionItem {
     // Forge eden_box.json.20.eden_box.json 签名：(ItemStack, @Nullable Level, List<Component>, TooltipFlag)
     @Override
     public void appendHoverText(ItemStack stack, @Nullable Level level,
-                                 List<Component> tooltip, TooltipFlag flag) {
+                                List<Component> tooltip, TooltipFlag flag) {
         PotionUtils.addPotionTooltip(effects, tooltip, 1.0f);
     }
 

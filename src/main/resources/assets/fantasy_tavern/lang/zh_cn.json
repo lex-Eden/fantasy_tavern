@@ -1,58 +1,63 @@
 {
-
   "itemGroup.fantasy_tavern_tab": "森罗酒馆:秘封",
   "itemGroup.fantasy_tavern_tab_other": "秘封酒馆:其他",
 
-  "item.fantasy_tavern.": "星盘",
   "item.fantasy_tavern.": "空白星图",
   "item.fantasy_tavern.": "星图",
   "item.fantasy_tavern.": "格林尼治的天文望远镜",
 
-  "item.fantasy_tavern.wheet_flour": "小麦粉",
-  "item.fantasy_tavern.yeast": "酵母",
   "item.fantasy_tavern.eden_box": "伊甸的惊喜盲盒",
 
   "item.fantasy_tavern.": "宇佐见莲子的帽子",
   "item.fantasy_tavern.": "玛艾露贝莉·赫恩的帽子",
 
+  "item.fantasy_tavern.horo_scope": "星象仪",
+  "tooltip.renkoitem.horo_scope.in_overwold":"§b当前处于主世界可以观测到，月相，坐标，群系，时间\n按住shft显示或右键在聊天栏里输出",
+  "tooltip.renkoitem.horo_scope.in_nether": "§4当前处于下界什么也观测不到",
+  "tooltip.renkoitem.horo_scope.in_other": "§b当前处于其他维度可以观测到，群系，时间，坐标\n按住shft显示或右键在聊天栏里输出",
+  "message.fantasy_tavern.horoscope": "§b----------\n群系:%1$s\n§b时间：%2$s\n§b月相：%3$s\n§b坐标：%4$s\n§b----------",
+  "message.fantasy_tavern.horoscope.innether": "§4----------\n这里看不到星星，无法推测\n§b----------",
+  "message.fantasy_tavern.horoscope.inother": "§b----------\n§b群系：%1$s\n§b时间：%2$s\n§b坐标：%3$s\n§b----------",
+  "message.fantasy_tavern.horoscope.unknown_biome": "§b该群系尚未被记录",
+
   "item.fantasy_tavern.enchanted_berry": "附魔甜浆果",
   "item.fantasy_tavern.lucky_berry": "幸运甜浆果",
-
-  "block.fantasy_tavern.enchant_berry_juice": "附魔浆果汁",
 
   "block.fantasy_tavern.satsuki_rin": "风与花的旋律",
   "block.fantasy_tavern.komeiji_koishi": "古茗地恋",
   "block.fantasy_tavern.remilia": "鲜红的幼月",
   "block.fantasy_tavern.tenshi": "有顶天",
   "block.fantasy_tavern.sakuya": "十六夜",
+  "block.fantasy_tavern.the_lost_emotion": "亡失感情",
 
   "block.fantasy_tavern.kaguya": "竹林月光",
   "block.fantasy_tavern.yuyuko": "樱葬",
 
   "block.fantasy_tavern.fourteenth_night": "十四夜",
 
-  "block.fantasy_tavern.illusionary_night": "幻视之夜",
-  "block.fantasy_tavern.dream_of_huaxu": "华胥之梦",
-  "block.fantasy_tavern.the_purest_sky_and_sea": "最澄澈的空与海",
-  "block.fantasy_tavern.celestial_wizardr": "太空魔术",
-  "block.fantasy_tavern.bell_of_avici": "无间之钟",
-  "block.fantasy_tavern.emotional_skyscraper": "感情的摩天轮",
-  "block.fantasy_tavern.wind_of_agartha": "阿加尔塔之风",
-  "block.fantasy_tavern.the_sea_that_reflects_one_s_home_planet": "故乡之星,倒映之海",
-  "block.fantasy_tavern.the_lost_emotion": "亡失感情",
-  "block.fantasy_tavern.illusionary_white_traveler": "幻想的白色旅人",
-  "block.fantasy_tavern.mugen_noh": "梦幻能",
-  "block.fantasy_tavern.entrust_the_world_to_idols": "寄世界于偶像",
+  "block.fantasy_tavern.dolls_in_pseudo_paradise": "蓬莱人形",
+  "block.fantasy_tavern.ghostly_field_club": "莲台野夜行",
+  "block.fantasy_tavern.changeability_of_strange_dream": "梦违科学世纪",
+  "block.fantasy_tavern.retrospective_53_minutes": "卯酉东海道",
+  "block.fantasy_tavern.magical_astronomy": "大空魔术",
+  "block.fantasy_tavern.unknown_flower_mesmerizing_journey": "未知之花，魅知之旅",
+  "block.fantasy_tavern.trojan_green_asteroid": "鸟船遗迹",
+  "block.fantasy_tavern.neo_traditionalism_of_japan": "伊奘诺物质",
+  "block.fantasy_tavern.dr_latencys_freak_report": "燕石博物志",
+  "block.fantasy_tavern.dateless_bar_old_adam": "旧约酒馆",
+  "block.fantasy_tavern.rainbow_colored_big_dipper": "虹色的北斗七星",
+  "block.fantasy_tavern.taboo_japan_disentanglement": "七夕坂梦幻能",
+  "block.fantasy_tavern.artificial_utopia_in_ruins": "灵长新益菓",
 
   "block.fantasy_tavern.": "星辉",
   "block.fantasy_tavern.": "终末星辉",
 
   "block.fantasy_tavern.sara_eden_fumo": "fumo(Sara_Eden)",
-  "block.fantasy_tavern.lex_eden_fumo": "fumo(Lex_Eden)",
+  "block.fantasy_tavern.lex_eden_fumo": "fumo(Lex_Eden)-所有者/程序",
   "block.fantasy_tavern.tirez_eden_fumo": "fumo(Tirez_Eden)",
-  "block.fantasy_tavern.hysler_fumo": "fumo(Hysler)",
-  "block.fantasy_tavern.hana_fumo": "fumo(hanatanizhiriuku)",
-  "block.fantasy_tavern.water_fumo": "fumo(Secluded_Water)",
+  "block.fantasy_tavern.hysler_fumo": "fumo(Hysler)-程序",
+  "block.fantasy_tavern.hana_fumo": "fumo(hanatanizhiriuku)-2D贴图美术",
+  "block.fantasy_tavern.water_fumo": "fumo(Secluded_Water)-贡献者",
 
   "effect.fantasy_tavern.wild_hungry": "反魂胃",
   "effect.fantasy_tavern.third_player": "风与花的祝福",
@@ -74,5 +79,15 @@
 
   "item.fantasy_tavern.music_boys_and_girls_of_the_age_of_science": "音乐唱片",
   "item.fantasy_tavern.music_boys_and_girls_of_the_age_of_science.desc": "The des Alies",
-  "item.fantasy_tavern.music_dics_boys_and_girls_of_the_age_of_science": "正在播放“The des Alies"
+  "item.fantasy_tavern.music_dics_boys_and_girls_of_the_age_of_science": "正在播放“The des Alies",
+
+
+  "moon_phase.fantasy_tavern.0": "满月",
+  "moon_phase.fantasy_tavern.1": "亏凸月",
+  "moon_phase.fantasy_tavern.2": "下弦月",
+  "moon_phase.fantasy_tavern.3": "残月",
+  "moon_phase.fantasy_tavern.4": "新月",
+  "moon_phase.fantasy_tavern.5": "蛾眉月",
+  "moon_phase.fantasy_tavern.6": "上弦月",
+  "moon_phase.fantasy_tavern.7": "盈凸月"
 }

@@ -1,10 +1,12 @@
 package com.lex_eden.fantasy_tavern;
 
+import com.github.ysbbbbbb.kaleidoscopetavern.item.BottleBlockItem;
 import com.lex_eden.fantasy_tavern.blocks.DrinkItemblocks;
 import com.lex_eden.fantasy_tavern.blocks.Coreblocks;
 import com.lex_eden.fantasy_tavern.data.*;
 import com.lex_eden.fantasy_tavern.effect.ModEffects;
 import com.lex_eden.fantasy_tavern.items.Coreitems;
+import com.lex_eden.fantasy_tavern.items.RenkoItems;
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.level.block.Blocks;
@@ -33,6 +35,7 @@ public class FANTASY_TAVERN
         IEventBus modEventBus = context.getModEventBus();
         modEventBus.addListener(this::commonSetup);
         Coreitems.register(modEventBus);
+        RenkoItems.register(modEventBus);
         CreateModeTabs.register(modEventBus);
         MinecraftForge.EVENT_BUS.register(this);
         DrinkItemblocks.register(modEventBus);
@@ -63,26 +66,28 @@ public class FANTASY_TAVERN
             event.accept(Coreitems.LUCKY_BERRY);
             // 饮品
             event.accept(Coreitems.KOMEIJI_KOISHI);
-            event.accept(Coreitems.THE_PUREST_SKY_AND_SEA);
-            event.accept(Coreitems.ILLUSIONARY_NIGHT);
-            event.accept(Coreitems.DREAM_OF_HUAXU);
-            event.accept(Coreitems.THE_PUREST_SKY_AND_SEA);
-            event.accept(Coreitems.CELESTIAL_WIZARDR);
-            event.accept(Coreitems.BELL_OF_AVICI);
-            event.accept(Coreitems.EMOTIONAL_SKYSCRAPER);
-            event.accept(Coreitems.WIND_OF_AGARTHA);
-            event.accept(Coreitems.THE_SEA_THAT_REFLECTS_ONE_S_HOME_PLANET);
+            event.accept(Coreitems.DOLLS_IN_PSEUDO_PARADISE);
+            event.accept(Coreitems.GHOSTLY_FIELD_CLUB);
+            event.accept(Coreitems.CHANGEABILITY_OF_STRANGE_DREAM);
+            event.accept(Coreitems.RETROSPECTIVE_53_MINUTES);
+            event.accept(Coreitems.MAGICAL_ASTRONOMY);
+            event.accept(Coreitems.UNKNOWN_FLOWER_MESMERIZING_JOURNEY);
+            event.accept(Coreitems.TROJAN_GREEN_ASTEROID);
+            event.accept(Coreitems.NEO_TRADITIONALISM_OF_JAPAN);
+            event.accept(Coreitems.DR_LATENCYS_FREAK_REPORT);
+            event.accept(Coreitems.DATELESS_BAR_OLD_ADAM);
+            event.accept(Coreitems.RAINBOW_COLORED_BIG_DIPPER);
+            event.accept(Coreitems.TABOO_JAPAN_DISENTANGLEMENT);
+            event.accept(Coreitems.ARTIFICIAL_UTOPIA_IN_RUINS);
             event.accept(Coreitems.THE_LOST_EMOTION);
-            event.accept(Coreitems.ILLUSIONARY_WHITE_TRAVELER);
-            event.accept(Coreitems.MUGEN_NOH);
-            event.accept(Coreitems.ENTRUST_THE_WORLD_TO_IDOLS);
             event.accept(Coreitems.SATSUKI_RIN);
             event.accept(Coreitems.SAKUYA);
-            event.accept(Coreitems.YUYUKO);
+            event.accept(BottleBlockItem.getMaxLevelDrink(Coreitems.YUYUKO));
             event.accept(Coreitems.KAGUYA);
             event.accept(Coreitems.FOURTEENTH_NIGHT);
-            event.accept(Coreitems.REMILIA);
             event.accept(Coreitems.TENSHI);
+            event.accept(Coreitems.REMILIA);
+            event.accept(RenkoItems.HORO_SCOPE);
         }
         {
             if (event.getTabKey() == CreateModeTabs.FANTASY_TAVERN_TAB_OTHER.getKey()){
@@ -90,9 +95,7 @@ public class FANTASY_TAVERN
                 event.accept(Coreitems.MUSIC_KID_FESTIVAL);
                 event.accept(Coreitems.MUSIC_BOYS_AND_GIRLS_OF_THE_AGE_OF_SCIENCE);
                 // fumo
-                event.accept(Coreblocks.SARA_EDEN_FUMO);
                 event.accept(Coreblocks.LEX_EDEN_FUMO);
-                event.accept(Coreblocks.TIREZ_EDEN_FUMO);
                 event.accept(Coreblocks.HYSLER_FUMO);
                 event.accept(Coreblocks.HANA_FUMO);
                 event.accept(Coreblocks.WATER_FUMO);
