@@ -64,6 +64,7 @@ public class FANTASY_TAVERN
             // 物品
             event.accept(Coreitems.ENCHANTED_BERRY);
             event.accept(Coreitems.LUCKY_BERRY);
+            event.accept(Coreitems.DISPOSABLE_CUP);
             // 饮品
             event.accept(Coreitems.KOMEIJI_KOISHI);
             event.accept(Coreitems.DOLLS_IN_PSEUDO_PARADISE);
