@@ -28,6 +28,7 @@ public class CreateModeTabs {
                         output.accept(Coreitems.ENCHANTED_BERRY.get());
                         output.accept(Coreitems.LUCKY_BERRY.get());
                         output.accept(RenkoItems.HORO_SCOPE.get());
+                        output.accept(Coreitems.DISPOSABLE_CUP.get());
                         // 鸡尾酒饮品
 
                         output.accept(Coreitems.SATSUKI_RIN.get());
