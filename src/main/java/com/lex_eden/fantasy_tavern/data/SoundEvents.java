@@ -16,6 +16,7 @@ public class SoundEvents {
 
     public static final RegistryObject<SoundEvent> SOUND_BOYS_AND_GIRLS_OF_THE_AGE_OF_SCIENCE = registerSoundEvents("boys_and_girls_of_the_age_of_science");
 
+    public static final RegistryObject<SoundEvent> SOUND_SATSUKI_RIN = registerSoundEvents("satsuki_rin");
 
     private static RegistryObject<SoundEvent> registerSoundEvents(String name){
         ResourceLocation id = ResourceLocation.fromNamespaceAndPath(FANTASY_TAVERN.MOD_ID,name);

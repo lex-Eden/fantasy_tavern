@@ -16,5 +16,14 @@
         "stream": true
       }
     ]
+  },
+  "satsuki_rin": {
+    "subtitle": "item.fantasy_tavern.music_dics_satsuki_rin",
+    "sounds": [
+      {
+        "name": "fantasy_tavern:satsuki_rin",
+        "stream": true
+      }
+    ]
   }
 }

@@ -25,6 +25,8 @@ public class Coreitems {
             ITEMS.register("music_kid_festival",()-> new RecordItem(15, SoundEvents.SOUND_KID_FESTIVAL, (new Item.Properties()).stacksTo(1).rarity(Rarity.RARE), 309 * 20));
     public static final RegistryObject<Item> MUSIC_BOYS_AND_GIRLS_OF_THE_AGE_OF_SCIENCE =
             ITEMS.register("music_boys_and_girls_of_the_age_of_science",()-> new RecordItem(15, SoundEvents.SOUND_BOYS_AND_GIRLS_OF_THE_AGE_OF_SCIENCE, (new Item.Properties()).stacksTo(1).rarity(Rarity.RARE), 204 * 20));
+    public static final RegistryObject<Item> MUSIC_SATSUKI_RIN =
+            ITEMS.register("music_satsuki_rin",()-> new RecordItem(15, SoundEvents.SOUND_SATSUKI_RIN, (new Item.Properties()).stacksTo(1).rarity(Rarity.EPIC), 262 * 20));
     // 物品注册
     public static final RegistryObject<Item> WHEET_FLOUR=
             ITEMS.register("wheet_flour",()-> new Item((new Item.Properties())));
