@@ -2,6 +2,7 @@ package com.lex_eden.fantasy_tavern.items;
 
 import com.github.ysbbbbbb.kaleidoscopetavern.item.CocktailBlockItem;
 import com.github.ysbbbbbb.kaleidoscopetavern.item.DrinkBlockItem;
+import com.github.ysbbbbbb.kaleidoscopetavern.item.GlasswareBlockItem;
 import com.lex_eden.fantasy_tavern.FANTASY_TAVERN;
 
 import com.lex_eden.fantasy_tavern.blocks.DrinkItemblocks;
@@ -36,6 +37,8 @@ public class Coreitems {
             ITEMS.register("wine_glass",()-> new Item(new Item.Properties()));
     public static final RegistryObject<Item> EDEN_BOX=
             ITEMS.register("eden_box",()-> new BlindBoxItem((new Item.Properties())));
+    public static final RegistryObject<Item> DISPOSABLE_CUP =
+            ITEMS.register("disposable_cup", () -> new GlasswareBlockItem(DrinkItemblocks.DISPOSABLE_CUP.get()));
     // 物品注册-浆果
 
     // 基础食物注册
